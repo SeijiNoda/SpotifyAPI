@@ -5,7 +5,7 @@ ECHO running playlist maker
 START CMD /k run_server.bat
 ECHO MESSAGE: Running server...
 TIMEOUT 2
-python "caller.py"
+py "caller.py"
 ECHO MESSAGE: Finished program, ending now.
 PAUSE
 EXIT
