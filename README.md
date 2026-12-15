@@ -12,10 +12,10 @@ O fluxo em [`generate_playlist.py`](./generate_playlist.py) foi refatorado para 
 
 ## Estrutura do projeto
 
-* [`generate_playlist.py`](./generate_playlist.py) — script principal em CLI responsável pela autenticação OAuth, paginação/deduplicação de faixas e criação/atualização da playlist.
-* [`.env.example`](./.env.example) — modelo de variáveis de ambiente com credenciais do app no Spotify e parâmetros de execução (copiado para `.env`).
-* `.cache` — cache local do token OAuth gerado pelo [Spotipy](https://spotipy.readthedocs.io/) (ignorado no Git via [`.gitignore`](./.gitignore)).
-* [`.gitignore`](./.gitignore) — ignora `.env`, `.cache`, artefatos de compilação e configurações do editor.
+* [`generate_playlist.py`](./generate_playlist.py) - script principal em CLI responsável pela autenticação OAuth, paginação/deduplicação de faixas e criação/atualização da playlist.
+* [`.env.example`](./.env.example) - modelo de variáveis de ambiente com credenciais do app no Spotify e parâmetros de execução (copiado para `.env`).
+* `.cache` - cache local do token OAuth gerado pelo [Spotipy](https://spotipy.readthedocs.io/) (ignorado no Git via [`.gitignore`](./.gitignore)).
+* [`.gitignore`](./.gitignore) - ignora `.env`, `.cache`, artefatos de compilação e configurações do editor.
 
 ## Configuração
 
@@ -60,7 +60,7 @@ python generate_playlist.py
 
 ## Built with
 
-* [Python 3](https://www.python.org/) — linguagem base do projeto
-  * [Spotipy](https://spotipy.readthedocs.io/) — cliente da Spotify Web API e gerenciamento _OAuth_ com cache de token
-  * [python-dotenv](https://pypi.org/project/python-dotenv/) — carregamento de variáveis de ambiente a partir de `.env` e [`.env.example`](./.env.example)
-* [Spotify for Developers](https://developer.spotify.com/) — endpoints da [Spotify Web API](https://developer.spotify.com/documentation/web-api) para perfil, biblioteca salva, top tracks e playlists
+* [Python 3](https://www.python.org/) - linguagem base do projeto
+  * [Spotipy](https://spotipy.readthedocs.io/) - cliente da Spotify Web API e gerenciamento _OAuth_ com cache de token
+  * [python-dotenv](https://pypi.org/project/python-dotenv/) - carregamento de variáveis de ambiente a partir de `.env` e [`.env.example`](./.env.example)
+* [Spotify for Developers](https://developer.spotify.com/) - endpoints da [Spotify Web API](https://developer.spotify.com/documentation/web-api) para perfil, biblioteca salva, top tracks e playlists
